@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YolRehber</string>
+    <string name="app_tagline">Turkey Transit &amp; Arrival Guide</string>
+    <string name="cd_hero_banner">Istanbul Bosphorus and transit skyline</string>
+    <string name="cd_arrival_banner">Traveler arriving at Turkish airport terminal</string>
+    <string name="cd_back_button">Go back</string>
+    <string name="cd_favorite_button">Save route</string>
+    <string name="cd_speak_phrase">Read Turkish phrase aloud</string>
+    <string name="cd_language_switch">Switch language</string>
+</resources>

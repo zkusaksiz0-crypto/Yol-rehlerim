@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YolRehber</string>
+    <string name="app_tagline">Türkiye Ulaşım Rehberi</string>
+    <string name="cd_hero_banner">İstanbul Boğazı ve ulaşım manzarası</string>
+    <string name="cd_arrival_banner">Türkiye havalimanına gelen yolcu</string>
+    <string name="cd_back_button">Geri dön</string>
+    <string name="cd_favorite_button">Rotayı kaydet</string>
+    <string name="cd_speak_phrase">Türkçe cümleyi sesli oku</string>
+    <string name="cd_language_switch">Dili değiştir</string>
+</resources>

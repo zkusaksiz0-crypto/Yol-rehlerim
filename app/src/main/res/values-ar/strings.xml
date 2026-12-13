@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YolRehber</string>
+    <string name="app_tagline">دليل المواصلات في تركيا</string>
+    <string name="cd_hero_banner">منظر البوسفور والمواصلات في إسطنبول</string>
+    <string name="cd_arrival_banner">مسافر يصل إلى مطار تركيا</string>
+    <string name="cd_back_button">رجوع</string>
+    <string name="cd_favorite_button">حفظ المسار</string>
+    <string name="cd_speak_phrase">نطق الجملة التركية</string>
+    <string name="cd_language_switch">تغيير اللغة</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YolRehber</string>
+    <string name="app_tagline">Транспортный гид по Турции</string>
+    <string name="cd_hero_banner">Босфор и транспорт Стамбула</string>
+    <string name="cd_arrival_banner">Путешественник в аэропорту Турции</string>
+    <string name="cd_back_button">Назад</string>
+    <string name="cd_favorite_button">Сохранить маршрут</string>
+    <string name="cd_speak_phrase">Озвучить фразу на турецком</string>
+    <string name="cd_language_switch">Сменить язык</string>
+</resources>

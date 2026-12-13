@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YolRehber</string>
+    <string name="app_tagline">Guide transport en Turquie</string>
+    <string name="cd_hero_banner">Bosphore et tramway à Istanbul</string>
+    <string name="cd_arrival_banner">Voyageur arrivant à l’aéroport</string>
+    <string name="cd_back_button">Retour</string>
+    <string name="cd_favorite_button">Enregistrer le trajet</string>
+    <string name="cd_speak_phrase">Lire la phrase en turc</string>
+    <string name="cd_language_switch">Changer de langue</string>
+</resources>

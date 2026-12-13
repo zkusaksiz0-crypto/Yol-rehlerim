@@ -1,0 +1,6 @@
+{
+  "name": "YolRehber",
+  "description": "Türkiye'ye gelen turistler için havalimanından şehre metro, otobüs, durak ve taksi ücreti rehberi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

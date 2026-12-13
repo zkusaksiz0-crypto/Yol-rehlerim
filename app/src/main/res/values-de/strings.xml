@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YolRehber</string>
+    <string name="app_tagline">Türkei Nahverkehr &amp; Ankunft</string>
+    <string name="cd_hero_banner">Istanbul Bosporus und Straßenbahn</string>
+    <string name="cd_arrival_banner">Reisender am Flughafen</string>
+    <string name="cd_back_button">Zurück</string>
+    <string name="cd_favorite_button">Route speichern</string>
+    <string name="cd_speak_phrase">Türkischen Satz vorlesen</string>
+    <string name="cd_language_switch">Sprache ändern</string>
+</resources>

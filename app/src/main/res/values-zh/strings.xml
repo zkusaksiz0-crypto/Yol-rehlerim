@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">YolRehber</string>
+    <string name="app_tagline">土耳其交通与入境指南</string>
+    <string name="cd_hero_banner">伊斯坦布尔博斯普鲁斯海峡与电车</string>
+    <string name="cd_arrival_banner">抵达土耳其机场的旅客</string>
+    <string name="cd_back_button">返回</string>
+    <string name="cd_favorite_button">收藏路线</string>
+    <string name="cd_speak_phrase">朗读土耳其语</string>
+    <string name="cd_language_switch">切换语言</string>
+</resources>
